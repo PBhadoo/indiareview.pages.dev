@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import '../styles/motion.css';
 import { getSite } from '../lib/site.ts';
 import { fmtDate } from '../lib/format.ts';
 
@@ -140,6 +141,7 @@ const current = (href: string) => (href === '/' ? path === '/' : path.startsWith
 
     <script>
       import '../scripts/chrome.ts';
+      import '../scripts/motion.ts';
     </script>
   </body>
 </html>
