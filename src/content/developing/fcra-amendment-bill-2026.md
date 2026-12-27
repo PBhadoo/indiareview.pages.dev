@@ -1,8 +1,8 @@
 ---
 title: Foreign Contribution (Regulation) Amendment Bill, 2026 before a Joint Parliamentary Committee
-date: 2026-08-12
+date: 2026-12-22
 category: governance
-summary: The Centre's bill to amend the FCRA 2010 was introduced in March 2026 and referred to a 31-member Joint Parliamentary Committee on 12 August 2026; the committee has not yet reported.
+summary: The Centre's bill to amend the FCRA 2010 is before a 31-member Joint Parliamentary Committee; on 22 December 2026 the Lok Sabha extended its reporting deadline to the last week of the 2027 Budget Session.
 status: developing
 knownFacts:
   - "The Foreign Contribution (Regulation) Amendment Bill, 2026 was introduced in the Lok Sabha on 25 March 2026 and seeks to amend the Foreign Contribution (Regulation) Act, 2010 [1]."
@@ -14,15 +14,20 @@ knownFacts:
   - "Congress, the Samajwadi Party and the DMK called for the Bill's withdrawal, and Opposition parties said some provisions could affect minority-run welfare and educational institutions [2]."
   - "Parliamentary Affairs Minister Kiren Rijiju said the changes are not religion-specific, that reservations can be raised before the committee, and that Opposition parties had themselves sought committee scrutiny [2]."
   - "The chief ministers of Nagaland, Mizoram and Meghalaya had earlier asked for detailed examination of the Bill, and some US lawmakers criticised it; India described the matter as an internal legislative one [2]."
+  - "On 9 December 2026 committee chair Sanjay Jaiswal said members had unanimously decided to seek an extension of the committee's tenure to discuss further issues; Christian organisations, former Supreme Court judge Madan Lokur and senior advocate Arvind P. Datar made presentations that day [3]."
+  - "Lokur and Datar suggested distinguishing organisations doing bona fide social work from delinquent ones; Christian organisations argued the Bill would curb their social work, according to sources quoted in the report [3]."
+  - "On 22 December 2026 the Lok Sabha adopted by voice vote a motion moved by Sanjay Jaiswal extending the committee's deadline to the first day of the last week of the 2027 Budget Session [4]."
 unknowns:
   - "Whether the Joint Parliamentary Committee will recommend amendments, and what they would be."
-  - "The date on which the Winter Session 2026 will begin, and so the exact committee deadline."
+  - "The dates of the 2027 Budget Session, and so the exact new committee deadline."
   - "Whether the Bill will be passed in its present form, amended, or not taken up."
   - "The government's own stated rationale for the Bill; the sources consulted report the Minister's remarks on process but not a statement of objects."
   - "How many registered organisations would be affected by the asset-vesting provisions; no official estimate was found."
 sources:
   - { title: "Bill Summary: The Foreign Contribution (Regulation) Amendment Bill, 2026", url: "https://prsindia.org/files/bills_acts/bills_parliament/2026/Summary-Foreign_Contribution_Bill_2026.pdf", publisher: PRS Legislative Research, type: reputable-media }
   - { title: "FCRA Bill sent to 31-member Joint Parliamentary Committee for detailed scrutiny", url: "https://www.businesstoday.in/india/story/fcra-bill-sent-to-31-member-joint-parliamentary-committee-for-detailed-scrutiny-548783-2026-08-12", publisher: Business Today, type: reputable-media }
+  - { title: "FCRA Bill: JPC to seek extension of tenure; Christian groups, ex-SC judge make presentations", url: "https://theprint.in/india/fcra-bill-jpc-to-seek-extension-of-tenure-christian-groups-ex-sc-judge-make-presentations/3121931/", publisher: ThePrint (PTI), type: reputable-media }
+  - { title: "Lok Sabha grants extension to JPC examining FCRA Amendment Bill", url: "https://newsonair.gov.in/lc-grants-extension-to-jcp-examining-fcra/", publisher: All India Radio News, type: reputable-media }
 ---
 
-This item records the status of a pending Bill as of 12 October 2026. Positions are attributed to the people who stated them; the item takes no view on them.
+This item records the status of a pending Bill as of 27 December 2026. Positions are attributed to the people who stated them; the item takes no view on them.
