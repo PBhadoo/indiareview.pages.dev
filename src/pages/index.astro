@@ -36,6 +36,7 @@ const latestDossiers = site.dossiers.slice(0, 3);
     </div>
     {scoredNone > 0 && <p class="small">{scoredNone} more scored {scoredNone === 1 ? 'action was' : 'actions were'} decided by independent institutions. {scoredNone === 1 ? 'It is' : 'They are'} listed with the actions but earn no party credit and are left out of every party total.</p>}
     <p class="small">{site.lastUpdated ? <>Data last updated {fmtDate(site.lastUpdated)}.</> : <>No entries have been published yet.</>}</p>
+    <p class="sister"><a class="btn btn-primary" href="https://punjabreview.pages.dev/" rel="noopener">Punjab Review: our sister site for Punjab <span aria-hidden="true">→</span></a></p>
   </div>
 
   <div class="wrap">

@@ -14,3 +14,6 @@ Files: `src/styles/motion.css`, `src/scripts/motion.ts` (both loaded by `Base.as
 - **Reduced motion:** every animation sits inside `prefers-reduced-motion: no-preference`; the script exits early.
 - **Never hide content without a way back:** the script hides only elements below the first screen; without JavaScript everything is visible.
 - **Numbers stay exact:** counters end on the server-rendered text.
+
+## Sister site
+The home page has a button and the footer a link to https://punjabreview.pages.dev/.
